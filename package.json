@@ -1,0 +1,11 @@
+{
+  "name": "datadash-playwright-qa",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "run": "node scrape-table-sums.js"
+  },
+  "dependencies": {
+    "playwright": "^1.42.0"
+  }
+}
